@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sort of a Mess — Summer Summit 2026 game jam project. Art assets by Anthony Yiu.">
+  <title>Sort of a Mess — Anthony Yiu</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../project-page.css" />
+  <style>
+    .back-link-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 32px;
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .back-link-top:hover { color: var(--purple); }
+    .back-link-top svg { width: 20px; height: 20px; }
+    .event-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin: 28px 0;
+    }
+    .event-meta-grid .meta-item .meta-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+    .event-meta-grid .meta-item .meta-value {
+      display: block;
+      margin-top: 4px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .event-meta-grid .team-member {
+      display: block;
+    }
+    .event-section {
+      margin-bottom: 36px;
+      padding-top: 8px;
+    }
+    .event-section h2 {
+      margin: 0 0 10px;
+      font: 600 clamp(1.15rem, 2.4vw, 1.4rem)/1.1 var(--display);
+      letter-spacing: -0.03em;
+    }
+    .event-section p,
+    .event-section li {
+      max-width: 760px;
+      color: #4c4b45;
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+    .event-section p { margin: 0 0 12px; }
+    .event-section ul {
+      margin: 8px 0 16px;
+      padding-left: 20px;
+    }
+    .event-section a {
+      color: var(--purple);
+      text-decoration: underline;
+    }
+    .media-card {
+      margin: 24px 0 28px;
+    }
+    .media-card img,
+    .media-card video {
+      width: 100%;
+      max-width: 900px;
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #111;
+    }
+    .media-card video {
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+    }
+    .media-card figcaption {
+      margin-top: 10px;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .media-fallback {
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      margin-top: 32px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+    }
+    .back-link svg { width: 16px; height: 16px; }
+    @media (max-width: 640px) {
+      .event-meta-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress"></div>
+  <header class="site-header project-nav">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-dropdown">
+        <a href="../index.html#work">Works <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="../project1.html">A Beautiful Machine</a>
+          <a href="../project2.html">Soul Containment Protocol</a>
+          <a href="../project3.html">UX Ethnography</a>
+          <a href="../project4.html">Horse Racing Data</a>
+          <a href="../project5.html">HorrorScope</a>
+          <a href="../project7.html">IAT313 Project</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../about.html">About <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="../about.html">About</a>
+          <a href="../activities.html" class="active">Activities</a>
+        </div>
+      </div>
+    </nav>
+    <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <main class="project-main" id="top">
+    <a href="../activities.html" class="back-link-top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Back to Activities
+    </a>
+
+    <span class="project-kicker">Game Jam · Summer Summit 2026 · Sep 4–6, 2026</span>
+    <h1 class="project-title">Sort of a Mess</h1>
+    <p class="project-intro">A fast-paced sorting game about working a shift as a garbage collector when the residents of your city start throwing away some very strange things.</p>
+
+    <div class="project-hero">
+      <img src="../sort-of-a-mess/sortofamess.png" alt="Sort of a Mess title screen with a garbage truck and menu buttons" />
+      <figcaption>Figure 1. Sort of a Mess title screen.</figcaption>
+    </div>
+
+    <div class="event-meta-grid">
+      <div class="meta-item">
+        <span class="meta-label">Role</span>
+        <span class="meta-value">Art Assets</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Timeframe</span>
+        <span class="meta-value">Sep 4–6, 2026</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Team</span>
+        <span class="meta-value">
+          <span class="team-member">Philip Jeon</span>
+          <span class="team-member">Kevin Diep</span>
+          <span class="team-member">Anthony Yiu</span>
+          <span class="team-member">Chris</span>
+          <span class="team-member">William Ho</span>
+          <span class="team-member">Keelan Hui</span>
+        </span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Focus</span>
+        <span class="meta-value">Game art · Collaboration</span>
+      </div>
+    </div>
+
+    <section class="event-section">
+      <h2>About the game</h2>
+      <p>Welcome to <strong>Sort Of A Mess</strong>, where you race against the clock to sort as much trash as possible correctly. Not every item belongs in the bin you expect, and some of the strange things residents throw away may attract even stranger problems.</p>
+      <ul>
+        <li><strong>Fast-paced action:</strong> A strict timer forces quick decisions as you figure out where each item belongs.</li>
+        <li><strong>Random events:</strong> Unexpected items can be helpful or detrimental, so every shift brings new surprises.</li>
+        <li><strong>Confusion:</strong> Wonder what kind of people are living in these houses to be throwing away this kind of stuff in this quantity.</li>
+      </ul>
+      <p>Inspired by <em>Scritchy Scratchy</em>, <em>WarioWare</em>, and <em>Agreeee</em>.</p>
+    </section>
+
+    <section class="event-section">
+      <h2>Gameplay</h2>
+      <figure class="media-card">
+        <img src="../sort-of-a-mess/trash.png" alt="Sort of a Mess gameplay showing sorting bins, a timer, and a pizza in a trash can" />
+        <figcaption>Figure 2. In-game sorting interface with landfill, recycling, compost, and paper bins.</figcaption>
+      </figure>
+      <p><a href="https://kevin-yip.itch.io/sort-of-a-mess" target="_blank" rel="noopener">Play Sort of a Mess on itch.io</a></p>
+    </section>
+
+    <section class="event-section">
+      <h2>Judge demo</h2>
+      <figure class="media-card">
+        <video controls preload="metadata" playsinline poster="../sort-of-a-mess/sortofamess.png">
+          <source src="../sort-of-a-mess/mike-demo-web.mp4" type="video/mp4" />
+          Your browser does not support the video element.
+        </video>
+        <figcaption>Figure 3. Gameplay footage from Mike, a judge from IronOak Games, during the Summer Summit 2026 jam.</figcaption>
+        <p class="media-fallback"><a href="../sort-of-a-mess/mike-demo-web.mp4" target="_blank" rel="noopener">Open the judge demo in a new tab</a></p>
+      </figure>
+    </section>
+
+    <section class="event-section">
+      <h2>Contribution and collaboration</h2>
+      <p>I contributed art assets to the team project. I had to leave early on two of the three event days, but I communicated this with my team beforehand. It was not an issue because we chose to collaborate online rather than in person on the school campus.</p>
+    </section>
+
+    <section class="event-section">
+      <h2>Unused intro animation</h2>
+      <p>I also created an intro animation for the start screen. Because the submission deadline was approaching and teammates were unavailable to add the new animation, it was not included in the final build.</p>
+      <figure class="media-card">
+        <video controls preload="metadata" playsinline poster="../sort-of-a-mess/sortofamess.png">
+          <source src="../sort-of-a-mess/unused-intro-web.mp4" type="video/mp4" />
+          Your browser does not support the video element.
+        </video>
+        <figcaption>Figure 4. Start screen intro animation created for the project but not integrated before submission.</figcaption>
+        <p class="media-fallback"><a href="../sort-of-a-mess/unused-intro-web.mp4" target="_blank" rel="noopener">Open the unused intro in a new tab</a></p>
+      </figure>
+      <p>The experience reinforced the importance of communicating early, prioritizing deliverables, and leaving enough integration time for last-minute additions.</p>
+    </section>
+
+    <section class="event-section">
+      <h2>Links</h2>
+      <p><a href="https://kevin-yip.itch.io/sort-of-a-mess" target="_blank" rel="noopener">Play Sort of a Mess on itch.io</a></p>
+      <p><a href="https://itch.io/jam/summer-summit-2026" target="_blank" rel="noopener">View the Summer Summit 2026 jam</a></p>
+    </section>
+
+    <a href="../activities.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Back to Activities
+    </a>
+  </main>
+
+  <div class="back-to-top-wrap">
+    <div></div>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
+    <div class="next-project"><a href="../activities.html">Activities →</a></div>
+  </div>
+
+  <footer class="site-footer section-pad">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/aky6/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <img src="../icons/linkedin.png" alt="LinkedIn" />
+      </a>
+      <a href="https://www.youtube.com/@anthonyy115" target="_blank" rel="noopener" aria-label="YouTube">
+        <img src="../icons/youtube.png" alt="YouTube" />
+      </a>
+      <a href="https://bsky.app/profile/ant-hony15.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky">
+        <img src="../icons/bluesky.png" alt="Bluesky" />
+      </a>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

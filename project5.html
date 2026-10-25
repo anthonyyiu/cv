@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HorrorScope — an IAT202 short film by Anthony Yiu and collaborators." />
+  <title>HorrorScope — Anthony Yiu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="project-page.css" />
+  <style>
+    .video-fallback {
+      display: block;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #111;
+    }
+    .video-fallback img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      opacity: 0.86;
+    }
+    .video-fallback span {
+      position: absolute;
+      inset: 50% auto auto 50%;
+      transform: translate(-50%, -50%);
+      padding: 12px 18px;
+      border: 1px solid #fff;
+      border-radius: 999px;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.65);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress"></div>
+  <header class="site-header project-nav">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="index.html#work">Works</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+  </header>
+  <main class="project-main" id="top">
+    <p class="project-kicker">IAT202 / New Media Images · Fall 2024</p>
+    <h1 class="project-title">Horror<br /><em>Scope</em></h1>
+    <p class="project-intro">A short film created for IAT202: New Media Images, exploring sequencing, sound-image relationships, visual effects, and continuity editing through a horror story. A college student ignores a strange horoscope telling them to stay awake. As warnings continue to haunt them throughout the day, they must uncover the truth before sleep takes them over.</p>
+    <div class="project-info">
+      <div><span class="project-label">Role</span><strong>Audio recording</strong></div>
+      <div><span class="project-label">Format</span><strong>Short film</strong></div>
+      <div><span class="project-label">Course</span><strong>IAT202 New Media Images</strong></div>
+      <div><span class="project-label">Year</span><strong>Fall 2024</strong></div>
+    </div>
+    <section class="project-section">
+      <h2>Watch the film</h2>
+      <div class="video-card">
+        <iframe src="https://www.youtube-nocookie.com/embed/1duDiLWw14M?rel=0" title="HorrorScope short film" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+    <section class="project-section">
+      <h2>About the film</h2>
+      <p>HorrorScope was created collaboratively by Anthony Yiu, Laily Ingleson, Manmeet Sagri, Neeshat Tasnim Eshika, Vithun Geetha Vinu, and Thi Ha Giang Nguyen.</p>
+      <p><a href="https://www.sfu.ca/siat/showcase/fall-2024-project-showcase/iat-202-horrorscope.html" target="_blank" rel="noopener" style="color: var(--purple); text-decoration: underline;">View the SFU project showcase page ↗</a></p>
+    </section>
+  </main>
+  <div class="back-to-top-wrap">
+    <div></div>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
+  </div>
+  <footer class="site-footer section-pad">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    if (window.location.protocol === 'file:') {
+      const player = document.querySelector('.video-card iframe');
+      const fallback = document.createElement('a');
+      fallback.className = 'video-fallback';
+      fallback.href = 'https://www.youtube.com/watch?v=1duDiLWw14M';
+      fallback.target = '_blank';
+      fallback.rel = 'noopener';
+      fallback.innerHTML = '<img src="https://i.ytimg.com/vi/1duDiLWw14M/hqdefault.jpg" alt="HorrorScope short film thumbnail"><span>Watch on YouTube ↗</span>';
+      player.replaceWith(fallback);
+    }
+  </script>
+</body>
+</html>

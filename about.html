@@ -28,59 +28,18 @@
       margin: 0 0 40px;
       max-width: 680px;
     }
-    .about-page .meta-row {
-      display: flex;
-      gap: 48px;
-      flex-wrap: wrap;
-      margin: 0 0 48px;
-    }
-    .about-page .meta-block {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .about-page .meta-label {
-      font-size: 12px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-weight: 500;
-    }
-    .about-page .meta-label::before {
-      content: '';
-      display: inline-block;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--purple);
-      margin-right: 8px;
-      vertical-align: middle;
-      position: relative;
-      top: -1px;
-    }
-    .about-page .meta-value {
-      font: 600 clamp(18px, 2vw, 22px)/1.2 var(--display);
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
     .about-page .about-hero {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
+      grid-template-columns: 180px 1fr;
+      gap: 32px;
       align-items: center;
       margin: 0 0 56px;
     }
-    .about-page .about-intro {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
     .about-page .portrait {
-      width: 100%;
-      aspect-ratio: 4 / 5;
+      width: 180px;
+      aspect-ratio: 1;
       border-radius: 20px;
       overflow: hidden;
-      margin: 0;
       background: #d6a5ff;
       position: relative;
     }
@@ -205,15 +164,6 @@
       color: var(--muted);
       margin-top: -6px;
     }
-    .about-page .resume-embed {
-      width: 100%;
-      height: 480px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      margin: 0 0 16px;
-      background: #fff;
-      display: block;
-    }
     .about-page .resume-download {
       display: inline-flex;
       align-items: center;
@@ -224,6 +174,15 @@
       transition: color 0.2s ease;
       text-decoration: none;
       cursor: pointer;
+    }
+    .about-page .resume-embed {
+      width: 100%;
+      height: 480px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      margin: 0 0 16px;
+      background: #fff;
+      display: block;
     }
     .about-page .resume-download:hover {
       color: var(--ink);
@@ -259,6 +218,9 @@
       color: var(--ink);
       transform: translateY(-2px);
     }
+    .about-page .experience-link {
+      margin-bottom: 56px;
+    }
     .about-page .social-links {
       display: flex;
       gap: 16px;
@@ -287,8 +249,8 @@
       filter: grayscale(0%) brightness(1);
     }
     @media (max-width: 640px) {
-      .about-page .meta-row { gap: 24px; }
-      .about-page .about-hero { grid-template-columns: 1fr; gap: 32px; }
+      .about-page .about-hero { grid-template-columns: 1fr; gap: 24px; }
+      .about-page .portrait { width: 140px; }
       .about-page .timeline-entry { grid-template-columns: 1fr; gap: 6px; }
       .about-page .stack-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
       .about-page .resume-embed { height: 320px; }
@@ -307,7 +269,9 @@
           <a href="project1.html">A Beautiful Machine</a>
           <a href="project2.html">Soul Containment Protocol</a>
           <a href="project3.html">UX Ethnography</a>
-          <a href="project4.html">Data Visualization</a>
+          <a href="project4.html">Horse Racing Data</a>
+          <a href="project5.html">HorrorScope</a>
+          <a href="project7.html">IAT313 Project</a>
         </div>
       </div>
       <div class="nav-dropdown">
@@ -317,7 +281,6 @@
           <a href="activities.html">Activities</a>
         </div>
       </div>
-      <a href="index.html#contact">Contact</a>
     </nav>
     <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -325,28 +288,13 @@
   <div class="cursor-glow" aria-hidden="true"></div>
 
   <main class="about-page">
-    <h1 class="page-heading">About Me</h1>
-    <p class="statement">I'm a UX designer and third-year Interactive Arts and Technology student at SFU, passionate about crafting intuitive digital experiences that blend research, Human-Computer Interaction principles, and visual design.</p>
-
-    <div class="meta-row">
-      <div class="meta-block">
-        <span class="meta-label">Location</span>
-        <span class="meta-value">Vancouver, BC</span>
-      </div>
-      <div class="meta-block">
-        <span class="meta-label">Availability</span>
-        <span class="meta-value">Open to work</span>
-      </div>
-    </div>
-
+    <h1 class="page-heading">About</h1>
+    <p class="statement">I'm a fourth-year Interactive Arts &amp; Technology student at SFU who enjoys bringing ideas to life through 3D animation, visual storytelling, and digital media.</p>
     <div class="about-hero">
       <div class="portrait">
         <div class="portrait-placeholder"></div>
       </div>
-      <div class="about-intro">
-        <p class="section-label">About Me</p>
-        <p class="bio">I'm a fourth-year Interactive Arts & Technology student specializing in 3D animation, visual storytelling, and digital media production. As a Bachelor of Arts student, I enjoy creating both physical and digital media. My love of animation and graphic novels drives me to make work that is imaginative, tactile, and thoughtful.</p>
-      </div>
+      <p class="bio">I work across physical and digital projects, from modeling and animation to UX research and visual design. I'm interested in making work that communicates clearly, feels thoughtful, and gives people something to connect with.</p>
     </div>
 
     <p class="section-label">Education</p>
@@ -361,37 +309,50 @@
       </div>
     </div>
 
+    <p class="section-label">Experience</p>
+    <div class="timeline">
+      <div class="timeline-entry">
+        <span class="timeline-date">Aug — Sep 2026</span>
+        <div class="timeline-content">
+          <h3>Summer CEWIL</h3>
+          <p class="timeline-role">StudioSIAT · SFU</p>
+          <p class="timeline-desc">Currently under NDA. Details about this experience cannot be shared publicly.</p>
+        </div>
+      </div>
+    </div>
+    <a href="activities.html" class="cta-link experience-link">View activities <span aria-hidden="true">→</span></a>
+
     <p class="section-label">Tools</p>
     <div class="stack-grid">
       <div class="stack-item">
         <img src="icons/figma.webp" alt="Figma" class="stack-icon" />
         <span class="stack-name">Figma</span>
-        <span class="stack-desc">product design</span>
+        <span class="stack-desc">Product Design</span>
       </div>
       <div class="stack-item">
         <img src="icons/adobe-cc.png" alt="Adobe CC" class="stack-icon" />
         <span class="stack-name">Adobe CC</span>
-        <span class="stack-desc">graphic design</span>
+        <span class="stack-desc">Graphic Design</span>
       </div>
       <div class="stack-item">
         <img src="icons/onshape.png" alt="Onshape" class="stack-icon" />
         <span class="stack-name">Onshape</span>
-        <span class="stack-desc">CAD modeling</span>
+        <span class="stack-desc">CAD Modeling</span>
       </div>
       <div class="stack-item">
         <img src="icons/maya.webp" alt="Autodesk Maya" class="stack-icon" />
         <span class="stack-name">Maya</span>
-        <span class="stack-desc">3D animation</span>
+        <span class="stack-desc">3D Animation</span>
       </div>
       <div class="stack-item">
         <img src="icons/blender.webp" alt="Blender" class="stack-icon" />
         <span class="stack-name">Blender</span>
-        <span class="stack-desc">3D modeling</span>
+        <span class="stack-desc">3D Modeling</span>
       </div>
       <div class="stack-item">
         <img src="icons/observable.webp" alt="Observable" class="stack-icon" />
         <span class="stack-name">Observable</span>
-        <span class="stack-desc">visualizations</span>
+        <span class="stack-desc">Visualizations</span>
       </div>
     </div>
 
@@ -407,9 +368,9 @@
     </a>
 
     <div class="cta-section" id="contact">
-      <p class="section-label">Say Hello</p>
-      <p class="cta-statement">I'm currently open to UI/UX or 3D design opportunities and would love to connect with companies looking for a creative, research-driven designer. Feel free to email me to discuss how I can contribute to your team.</p>
-      <a class="cta-link" href="index.html#contact">Contact Me</a>
+      <p class="section-label">Contact</p>
+      <p class="cta-statement">I'm open to creative opportunities in 3D, digital media, and UX. If you would like to work together, feel free to get in touch.</p>
+      <a class="cta-link" href="mailto:aky6@sfu.ca">Get in touch</a>
       <div class="social-links">
         <a href="https://www.linkedin.com/in/aky6/" target="_blank" rel="noopener" aria-label="LinkedIn">
           <img src="icons/linkedin.png" alt="LinkedIn" />

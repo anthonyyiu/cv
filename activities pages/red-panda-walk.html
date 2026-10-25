@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Red Panda Walk — a Blender modeling and animation project by Anthony Yiu." />
+  <title>Red Panda Walk — Anthony Yiu</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../project-page.css" />
+  <style>
+    .back-link-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 32px;
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .back-link-top:hover { color: var(--purple); }
+    .back-link-top svg { width: 20px; height: 20px; }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      margin-top: 32px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+    .back-link:hover { color: var(--ink); border-color: var(--purple); background: rgba(124, 58, 237, 0.05); }
+    .back-link svg { width: 16px; height: 16px; }
+    .project-info-4col {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin: 28px 0;
+    }
+    .project-info-4col .meta-item .meta-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+    .project-info-4col .meta-item .meta-value {
+      display: block;
+      margin-top: 4px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .project-section { margin-bottom: 36px; padding-top: 8px; }
+    .project-section h2 {
+      margin: 0 0 10px;
+      font: 600 clamp(1.15rem, 2.4vw, 1.4rem)/1.1 var(--display);
+      letter-spacing: -0.03em;
+    }
+    .project-section p {
+      margin: 0 0 12px;
+      max-width: 760px;
+      color: #4c4b45;
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+    .project-section ul {
+      margin: 8px 0 16px;
+      padding-left: 20px;
+    }
+    .project-section ul li {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: #4c4b45;
+    }
+    .figure-block {
+      margin: 24px 0 28px;
+    }
+    .figure-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .figure-block figcaption {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .video-card {
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      background: #000;
+      margin: 16px 0;
+    }
+    .video-card iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      display: block;
+    }
+    .video-card .video-label {
+      display: block;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--cream);
+      border-top: 1px solid var(--line);
+    }
+    @media (max-width: 640px) {
+      .project-info-4col { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress"></div>
+  <header class="site-header project-nav">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-dropdown">
+        <a href="../index.html#work">Works <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="../project1.html">A Beautiful Machine</a>
+          <a href="../project2.html">Soul Containment Protocol</a>
+          <a href="../project3.html">UX Ethnography</a>
+          <a href="../project4.html">Horse Racing Data</a>
+          <a href="../project5.html">HorrorScope</a>
+          <a href="../project7.html">IAT313 Project</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../about.html">About <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="../about.html">About</a>
+          <a href="../activities.html">Activities</a>
+        </div>
+      </div>
+    </nav>
+    <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <main class="project-main" id="top">
+    <a href="../activities.html" class="back-link-top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Back to Activities
+    </a>
+
+    <span class="project-kicker">IAT443 Skill Test · September–October 2026</span>
+    <h1 class="project-title">Red Panda<br /><em>Walk</em></h1>
+    <p class="project-intro">I had a skill test assignment to demonstrate my proficiency in Blender for my IAT443 class. The task was to model and animate a red panda plush under 10k polygons and to animate a single motion of our choosing. I was eager to show my skills, so I went the extra mile and did a complete animation.</p>
+
+    <figure class="figure-block">
+      <img src="../red-panda-walk-preview.png" alt="Completed red panda model in Blender in front of a green screen" />
+      <figcaption>The completed Cappu model in Blender.</figcaption>
+    </figure>
+
+    <div class="project-info-4col">
+      <div class="meta-item">
+        <span class="meta-label">Role</span>
+        <span class="meta-value">3D artist</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Timeframe</span>
+        <span class="meta-value">September–October 2026</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Toolkit</span>
+        <span class="meta-value">Blender · DaVinci Resolve · Clip Studio Paint</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Focus</span>
+        <span class="meta-value">Modeling · Rigging · Animation</span>
+      </div>
+    </div>
+
+    <section class="project-section">
+      <h2>The skill test</h2>
+      <p>The assignment was to model and animate a red panda plush under 10k polygons, with one motion of our choosing, such as a tail swishing side to side, waving a paw, ear flick, etc. We were encouraged to “flex” if we had the time, and I was eager to show my skills so I went the extra mile and did a complete animation.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Final animation</h2>
+      <p>I was inspired by the popular YouTube meme <a href="https://youtu.be/xa1Zn6XrDlM?si=WKllJTqWsz65FPNH" target="_blank" rel="noopener">“he walk” by Narpy</a> to create a parody of my own with the red panda (or “Cappu,” the school mascot) model.</p>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/6vX-vsB5CcI" title="Red Panda Walk final animation" allowfullscreen></iframe>
+        <span class="video-label">Red Panda Walk — final animation</span>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Modeling process</h2>
+      <p>Five hour progress video of the skill test.</p>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/rn2j4a31YvY" title="Red Panda Walk five-hour Blender progress video" allowfullscreen></iframe>
+        <span class="video-label">Five-hour Blender progress video</span>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Editing the parody</h2>
+      <p>To do this, I learned DaVinci Resolve. It was my first time using the software. There were quite a few hiccups, but I had done some testing right before I began editing the animation. I had learned how to use the Effects and Inspector tabs to accomplish everything I wanted, such as green screen removal, mirror, snipping, etc.</p>
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/j3uRFUnH77s" title="Red Panda Walk two-hour DaVinci Resolve editing process" allowfullscreen></iframe>
+        <span class="video-label">Two-hour DaVinci Resolve editing process</span>
+      </div>
+    </section>
+
+    <a href="../activities.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      Back to Activities
+    </a>
+  </main>
+
+  <div class="back-to-top-wrap">
+    <div></div>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
+    <div class="next-project"><a href="../activities.html">Activities →</a></div>
+  </div>
+
+  <footer class="site-footer section-pad">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/aky6/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="../icons/linkedin.png" alt="LinkedIn" /></a>
+      <a href="https://www.youtube.com/@anthonyy115" target="_blank" rel="noopener" aria-label="YouTube"><img src="../icons/youtube.png" alt="YouTube" /></a>
+      <a href="https://bsky.app/profile/ant-hony15.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky"><img src="../icons/bluesky.png" alt="Bluesky" /></a>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

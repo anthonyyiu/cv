@@ -159,6 +159,10 @@
       object-fit: cover;
       display: block;
     }
+    .activities-page .project-entry-thumb img[src*="horse-racing-preview"] {
+      object-fit: cover;
+      background: none;
+    }
     .activities-page .project-entry-arrow {
       font-size: 24px;
       font-weight: 300;
@@ -199,7 +203,9 @@
           <a href="project1.html">A Beautiful Machine</a>
           <a href="project2.html">Soul Containment Protocol</a>
           <a href="project3.html">UX Ethnography</a>
-          <a href="project4.html">Data Visualization</a>
+          <a href="project4.html">Horse Racing Data</a>
+          <a href="project5.html">HorrorScope</a>
+          <a href="project7.html">IAT313 Project</a>
         </div>
       </div>
       <div class="nav-dropdown">
@@ -209,7 +215,6 @@
           <a href="activities.html" class="active">Activities</a>
         </div>
       </div>
-      <a href="index.html#contact">Contact</a>
     </nav>
     <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -218,11 +223,22 @@
 
   <main class="activities-page">
     <h1 class="page-heading">Activities</h1>
-    <p class="page-intro">Beyond coursework — events, personal projects, and volunteer work that shaped my perspective and skills.</p>
+    <p class="page-intro">A collection of events, personal projects, and volunteer work outside of my coursework.</p>
 
     <h2 class="section-heading">Events</h2>
     <p class="section-desc">Conferences, hackathons, and industry events.</p>
     <div class="projects-list">
+      <a href="activities%20pages/event-3.html" class="project-entry">
+        <div class="project-entry-info">
+          <span class="project-entry-tag">Game Jam · Summer Summit 2026 · September 4-6, 2026</span>
+          <h3>Sort of a Mess — Summer Summit 2026</h3>
+          <p>Contributed art assets to a game jam project. Worked through limited availability by communicating with teammates, though a new start screen animation could not be added before the submission deadline.</p>
+        </div>
+        <div class="project-entry-thumb">
+          <img src="sort-of-a-mess/sortofamess.png" alt="Sort of a Mess title screen" />
+        </div>
+        <span class="project-entry-arrow">&gt;</span>
+      </a>
       <a href="activities%20pages/event-1.html" class="project-entry">
         <div class="project-entry-info">
           <span class="project-entry-tag">Showcase · July 15, 2026 <span class="award-tag">🏆 People's Choice</span></span>
@@ -261,11 +277,57 @@
         </div>
         <span class="project-entry-arrow">&gt;</span>
       </a>
+      <a href="activities%20pages/red-panda-walk.html" class="project-entry">
+        <div class="project-entry-info">
+          <span class="project-entry-tag">3D Animation · IAT443 · September–October 2026</span>
+          <h3>Red Panda Walk</h3>
+          <p>A Blender skill test assignment to model and animate a red panda plush under 10k polygons. I went the extra mile and created a complete animation, then edited the parody in DaVinci Resolve.</p>
+        </div>
+        <div class="project-entry-thumb">
+          <img src="red-panda-walk-preview.png" alt="Red panda character model in Blender" />
+        </div>
+        <span class="project-entry-arrow">&gt;</span>
+      </a>
+      <a href="project4.html" class="project-entry">
+        <div class="project-entry-info">
+          <span class="project-entry-tag">Data Visualization · Spring 2026</span>
+          <h3>Horse Racing Data</h3>
+          <p>A personal passion project developed alongside my IAT355 final project, using feedback to refine an interactive visualization of horse racing statistics and records.</p>
+        </div>
+        <div class="project-entry-thumb">
+          <img src="horse-racing-preview.png" alt="Horse Racing Data visualization preview" />
+        </div>
+        <span class="project-entry-arrow">&gt;</span>
+      </a>
     </div>
 
     <h2 class="section-heading">Volunteer</h2>
     <p class="section-desc">Community involvement and volunteer work.</p>
     <div class="timeline">
+      <div class="timeline-entry">
+        <span class="timeline-date">Aug 29, 2026</span>
+        <div class="timeline-content">
+          <h3>SFU SummerFest</h3>
+          <p class="timeline-role">Volunteer — Entry &amp; Admissions</p>
+          <ul>
+            <li>Scanned tickets and welcomed attendees at entry</li>
+            <li>Directed foot traffic, managed lines, and distributed wristbands</li>
+            <li>Answered questions and gave attendees directions throughout the event</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-entry">
+        <span class="timeline-date">Aug 1, 2026</span>
+        <div class="timeline-content">
+          <h3>AniRevo 2026</h3>
+          <p class="timeline-role">SFU SIAT × SCA Booth Volunteer</p>
+          <ul>
+            <li>Engaged with attendees and introduced them to the SIAT and SCA programs, Cappuverse, and the Cappuverse YouTube channel</li>
+            <li>Shared personal experience with SIAT and answered questions about the program</li>
+            <li>Promoted the booth by holding a poster and distributing brochures and cards</li>
+          </ul>
+        </div>
+      </div>
       <div class="timeline-entry">
         <span class="timeline-date">Jul 2024 — Present</span>
         <div class="timeline-content">
@@ -279,7 +341,7 @@
         </div>
       </div>
       <div class="timeline-entry">
-        <span class="timeline-date">Jul 2021 — Jul 2022</span>
+        <span class="timeline-date">Sep 2017 — Jun 2022</span>
         <div class="timeline-content">
           <h3>Vancouver Public Library</h3>
           <p class="timeline-role">Teen Advisory Group</p>
@@ -287,30 +349,6 @@
             <li>Contributed to publishing Ink Magazine and organizing the Page by Page Contest</li>
             <li>Provided input on design and promotion</li>
             <li>Collaborated with peers to improve programming and services</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-entry">
-        <span class="timeline-date">Sep 2017 — Jun 2022</span>
-        <div class="timeline-content">
-          <h3>South Vancouver Neighborhood House</h3>
-          <p class="timeline-role">Neighborhood Youth Initiative — Volunteer</p>
-          <ul>
-            <li>Coordinated and delivered youth programming and events</li>
-            <li>Developed activity schedules and logistics with staff and peers</li>
-            <li>Designed promotional materials using Canva</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-entry">
-        <span class="timeline-date">Mar 2022</span>
-        <div class="timeline-content">
-          <h3>Guardteck Security</h3>
-          <p class="timeline-role">Intern</p>
-          <ul>
-            <li>Reported to supervisor on task completion and issues</li>
-            <li>Handled inventory tracking and management</li>
-            <li>Made phone calls to employees for shift scheduling</li>
           </ul>
         </div>
       </div>
