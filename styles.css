@@ -113,6 +113,7 @@ a { color: inherit; text-decoration: none; }
 }
 .desktop-nav > a:hover { transform: translateY(-1px); }
 .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
+.header-contact .nav-dropdown-menu { left: auto; right: 0; }
 .nav-dropdown-menu {
   position: absolute;
   top: 100%;
@@ -157,6 +158,20 @@ a { color: inherit; text-decoration: none; }
   background: var(--purple);
   color: var(--cream);
   transform: translateY(-1px);
+}
+.desktop-nav .header-contact > .header-cta {
+  padding: 10px 16px;
+  color: var(--purple);
+}
+.desktop-nav .header-contact > .header-cta:hover,
+.desktop-nav .header-contact > .header-cta:focus-visible {
+  background: var(--purple);
+  color: var(--cream);
+  transform: translateY(-1px);
+}
+.header-contact .nav-dropdown-menu {
+  width: max-content;
+  min-width: 100%;
 }
 .menu-toggle {
   display: none;
@@ -234,6 +249,8 @@ a { color: inherit; text-decoration: none; }
 /* ---------- TICKER ---------- */
 /* ---------- WORK ---------- */
 .work {
+  max-width: 1064px;
+  margin: 0 auto;
   padding-top: clamp(48px, 7vw, 96px);
   padding-bottom: clamp(100px, 14vw, 190px);
 }
@@ -266,11 +283,11 @@ a { color: inherit; text-decoration: none; }
 .project-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 70px 22px;
+  gap: 60px 22px;
 }
 .project-card { display: block; }
 .project-image {
-  aspect-ratio: 1.22;
+  aspect-ratio: 1.3;
   border-radius: 3px;
   position: relative;
   overflow: hidden;
@@ -288,6 +305,8 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase;
 }
 .image-arc { background: #f37d5f; display: grid; place-items: center; }
+.image-graveyard { background: #d3d3d3; display: grid; place-items: center; }
+.image-graveyard img { object-fit: contain; background: #d3d3d3; transform: scale(0.9); }
 .image-mori { background: #d3d5b8; display: grid; place-items: center; }
 .image-pulse { background: #3f5b52; display: grid; place-items: center; }
 .image-common { background: #b7b7fd; padding: 0; display: flex; align-items: center; }
@@ -578,6 +597,8 @@ a { color: inherit; text-decoration: none; }
   }
   .nav-dropdown.open .nav-dropdown-menu { display: flex; }
   .header-cta { display: none; }
+  .desktop-nav .header-contact > .header-cta { display: inline-flex; width: 100%; }
+  .desktop-nav .header-contact .nav-dropdown-menu { display: flex; }
   .menu-toggle { display: flex; flex-direction: column; gap: 6px; }
   .menu-toggle span { height: 1px; width: 18px; }
   .hero { min-height: calc(100vh - 72px); padding-top: 80px; }

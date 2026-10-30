@@ -3,24 +3,236 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="IAT313 project by Anthony Yiu." />
-  <title>IAT313 Project — Anthony Yiu</title>
+  <meta name="description" content="Graveyard Shift, a visual novel created for IAT313 by Anthony Yiu and team." />
+  <title>Graveyard Shift — Anthony Yiu</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="project-page.css" />
 </head>
 <body>
+  <div class="scroll-progress"></div>
   <header class="site-header project-nav">
     <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation"><a href="index.html#work">Works</a><a href="about.html">About</a></nav>
-    <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-dropdown">
+        <a href="index.html#work">Works <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="project1.html">A Beautiful Machine</a>
+          <a href="project2.html">Soul Containment Protocol</a>
+          <a href="project3.html">UX Ethnography</a>
+          <a href="project4.html">Horse Racing Data</a>
+          <a href="project5.html">HorrorScope</a>
+          <a href="project7.html">Graveyard Shift</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="about.html">About <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+        </div>
+      </div>
+      <div class="nav-dropdown header-contact">
+        <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+        <div class="nav-dropdown-menu"><a href="about.html#resume">Resume</a></div>
+      </div>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </header>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
   <main class="project-main" id="top">
-    <p class="project-kicker">IAT313</p>
-    <h1 class="project-title">IAT313<br /><em>Project</em></h1>
-    <p class="project-intro">Course project details coming soon.</p>
+    <p class="project-kicker">IAT313 / Visual Novel</p>
+    <h1 class="project-title project-logo-title"><img src="IAT313-graveyard-shift/graveyard-shift-logo.png" alt="Graveyard Shift" /></h1>
+    <p class="project-intro">An apathetic middle-aged man gets hired as a janitor at a haunted office building. He and another office worker must team up with ghostly office supplies to escape before the sinister building traps them there forever.</p>
+
+    <div class="project-info">
+      <div><span class="project-label">Role</span><strong>Art and asset creation</strong></div>
+      <div><span class="project-label">Timeframe</span><strong>May to August 2025</strong></div>
+      <div><span class="project-label">Format</span><strong>Visual Novel</strong></div>
+      <div><span class="project-label">Team</span><strong>Anthony Yiu, Timothy Z. Liam C. and Alex M.</strong></div>
+    </div>
+
+    <section class="project-section">
+      <p>For the final project in our Narrative and New Media course, we were allowed to adapt a story we had written earlier in the course into any format we wanted, and we chose a visual novel game. We were inspired by Hades (text boxes), Pokémon (RPG elements and text boxes), Hollow Knight (tone), and Steins;Gate (visual-novel format and aesthetic). This was a new experience: working with a team to create a complete game. Through this, I learned a lot about game design, narrative, and team coordination.</p>
+      <p><strong>Graveyard Shift is an interactive story experience where a middle-aged janitor is trapped in a haunted building and must explore and fight his way out, accompanied by his fellow employees and a ghostly mop companion. The story is the main focus and drives engagement, with gameplay sections to enhance its interactivity.</strong> <strong>The core gameplay mechanics center on reading the story as it unfolds and making choices that affect it, from small dialogue changes to branching paths. The player decides how Wilson acts, and good or bad responses change the story and its ending.</strong> <strong>This leads to one of two endings, determined by the morality of the player's choices. In the bad ending, if Wilson is selfish, the haunted building chooses him to replace Aaron as the boss, perpetuating the cycle of corruption. In the good ending, if Wilson is selfless, he and his friends overthrow Aaron and take over as benevolent leaders.</strong></p>
+    </section>
+
+    <section class="project-section" aria-labelledby="contributions-heading">
+      <h2 id="contributions-heading">My Contributions</h2>
+      <p>I volunteered to do the art and assets, sharing the role with Alex. I created the logo, backgrounds, sprites, and animations (start screen and combat sprites). I also wrote dialogue for some of the branching paths.</p>
+      <h3 class="subheader">Software used</h3>
+      <ul>
+        <li>GIMP — Editing</li>
+        <li>Krita — Animation</li>
+        <li>Autodesk Sketchbook — Drawing</li>
+      </ul>
+    </section>
+
+    <section class="project-section" aria-labelledby="opening-screen-heading">
+      <h2 id="opening-screen-heading">Opening screen</h2>
+      <div class="project-hero cg-opening-screen">
+        <video controls autoplay muted loop preload="auto" playsinline poster="IAT313-graveyard-shift/graveyard-shift-logo.png" aria-label="Graveyard Shift opening screen">
+          <source src="IAT313-graveyard-shift/opening-screen.mp4" type='video/mp4; codecs="avc1.4D401F, mp4a.40.2"' />
+          <source src="IAT313-graveyard-shift/opening-screen-vp8.webm" type='video/webm; codecs="vp8, vorbis"' />
+          <source src="IAT313-graveyard-shift/opening-screen.webm" type="video/webm" />
+        </video>
+        <a class="media-download" href="IAT313-graveyard-shift/opening-screen.mp4" download>Download the opening screen video</a>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="gameplay-heading">
+      <h2 id="gameplay-heading">Gameplay sample</h2>
+      <div class="project-hero gameplay-sample">
+        <video controls preload="metadata" playsinline poster="IAT313-graveyard-shift/gameplay-sample-poster.jpg" aria-label="Graveyard Shift gameplay sample">
+          <source src="IAT313-graveyard-shift/gameplay-sample.mp4" type="video/mp4" />
+        </video>
+        <a class="media-download" href="IAT313-graveyard-shift/gameplay-sample.mp4" download>Download the gameplay sample</a>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="early-draft-heading">
+      <h2 id="early-draft-heading">Early Draft</h2>
+      <div class="artwork-gallery cg-gallery">
+        <figure class="artwork-card">
+          <img src="IAT313-graveyard-shift/background-draft.png" alt="Early draft of an office background" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="backgrounds-heading">
+      <h2 id="backgrounds-heading">Backgrounds</h2>
+      <p>I created all of the backgrounds, with images provided courtesy of Alex. I used GIMP to edit them, removing any identifying details, and removed detail to suit a background. I was inspired by the webcomic, Homestuck, and their incorporation of real life images blending with the comic artstyle. This was done through the use of the colorize and posterize tools to achieve a flattened surface look in the photos.</p>
+      <div class="background-gallery">
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/tables1.jpg" alt="Common room with tables in its base color treatment" loading="lazy" />
+            <img src="IAT313-graveyard-shift/tables2.jpg" alt="Common room with tables in a haunted blue treatment" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/storage2.jpg" alt="Storage room in its base color treatment" loading="lazy" />
+            <img src="IAT313-graveyard-shift/storage1.jpg" alt="Storage room in a haunted blue treatment" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/officea2.jpg" alt="A blue-toned office with desks and large windows" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/officeb2.jpg" alt="Office cubicles in their base color treatment" loading="lazy" />
+            <img src="IAT313-graveyard-shift/officeb1.jpg" alt="Office cubicles in a haunted blue treatment" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/officec1.jpg" alt="Private office in its base color treatment" loading="lazy" />
+            <img src="IAT313-graveyard-shift/officec2.jpg" alt="Private office in a haunted blue treatment" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="background-card">
+          <div class="background-pair">
+            <img src="IAT313-graveyard-shift/bedroom1.png" alt="Illustrated bedroom in its base color treatment" loading="lazy" />
+            <img src="IAT313-graveyard-shift/bedroom2.png" alt="Illustrated bedroom in a haunted blue treatment" loading="lazy" />
+          </div>
+        </figure>
+      </div>
+      <p class="gallery-caption">Office backgrounds in day and night.</p>
+    </section>
+
+    <section class="project-section" aria-labelledby="cg-heading">
+      <h2 id="cg-heading">CG Arts</h2>
+      <p>Most of the CG arts were made by me using Autodesk Sketchbook. They were meant to be important scenes in the story and thus, were given greater effort.</p>
+      <div class="artwork-gallery cg-gallery">
+        <figure class="artwork-card">
+          <img src="IAT313-graveyard-shift/cg-office.png" alt="Illustrated office scene at sunset, with a worker behind a desk" loading="lazy" />
+        </figure>
+        <figure class="artwork-card">
+          <img src="IAT313-graveyard-shift/cg-office-detail.png" alt="Closer view of the tired office worker at his desk" loading="lazy" />
+        </figure>
+      </div>
+      <p class="gallery-caption">Wilson in the Selfish (Bad) Ending</p>
+    </section>
+
+    <section class="project-section" aria-labelledby="boss-meeting-heading">
+      <h2 id="boss-meeting-heading">CGs for meeting the Boss</h2>
+      <div class="artwork-gallery cg-gallery">
+        <figure class="artwork-card">
+          <img src="IAT313-graveyard-shift/boss-meeting-color.png" alt="Color CG of the office boss at his desk" loading="lazy" />
+        </figure>
+        <figure class="artwork-card">
+          <img src="IAT313-graveyard-shift/boss-meeting-dim.png" alt="Dim CG of the office boss meeting scene" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="sprites-heading">
+      <h2 id="sprites-heading">Miniboss</h2>
+      <p>Alex was in charge of the character sprites, although I did create the Miniboss and the main character (Wilson) sprites, including Wilson's combat sprites.</p>
+      <div class="artwork-gallery sprite-gallery">
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img src="IAT313-graveyard-shift/miniboss-progress.png" alt="Progress image of the miniboss character" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img src="IAT313-graveyard-shift/monitor-ghost-idle.png" alt="Miniboss character sprite with a blank monitor screen" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img src="IAT313-graveyard-shift/monitor-ghost-warning.png" alt="Miniboss character sprite with a warning symbol on its monitor" loading="lazy" />
+          </div>
+        </figure>
+      </div>
+      <p class="gallery-caption">The BUSINESSMAN Miniboss.</p>
+      <h3 class="subheader">Early draft fight sprites</h3>
+      <div class="artwork-gallery sprite-gallery">
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img src="IAT313-graveyard-shift/miniboss-fight-loop.gif" alt="Early draft miniboss fight loop sprite" loading="eager" />
+          </div>
+        </figure>
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img src="IAT313-graveyard-shift/miniboss-broom-fight-loop.gif" alt="Early draft miniboss fight loop sprite with a broom equipped" loading="eager" />
+          </div>
+        </figure>
+      </div>
+      <h3 class="subheader">Unused Sally the Mop sprites</h3>
+      <div class="artwork-gallery sprite-gallery">
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img class="sally-sprite" src="IAT313-graveyard-shift/sally-the-mop-unused-1.png" alt="Unused Sally the Mop sprite with a blue effect" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img class="sally-sprite" src="IAT313-graveyard-shift/sally-the-mop-unused-2.png" alt="Unused angry Sally the Mop sprite with a red effect" loading="lazy" />
+          </div>
+        </figure>
+        <figure class="artwork-card sprite-card">
+          <div class="sprite-frame">
+            <img class="sally-sprite" src="IAT313-graveyard-shift/sally-the-mop-unused-3.png" alt="Unused Sally the Mop sprite" loading="lazy" />
+          </div>
+        </figure>
+      </div>
+      <p class="gallery-caption">Unused Sally the Mop sprites, opted to go for hand drawn sprites instead of edited stock photo. Used emanata to convey emotion on a faceless mop.</p>
+    </section>
   </main>
-  <div class="back-to-top-wrap"><div></div><a class="back-to-top" href="#top">↑ Back to top</a><div class="next-project"><a href="index.html">Home →</a></div></div>
-  <footer class="site-footer section-pad"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a><p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p></footer>
+
+  <div class="back-to-top-wrap">
+    <div></div>
+    <a class="back-to-top" href="#top">↑ Back to top</a>
+    <div class="next-project"><a href="index.html#work">All projects →</a></div>
+  </div>
+  <footer class="site-footer section-pad">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
+    <p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

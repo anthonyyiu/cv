@@ -101,6 +101,7 @@
       line-height: 1.6;
     }
     .video-card {
+      display: block;
       border-radius: 18px;
       border: 1px solid var(--line);
       overflow: hidden;
@@ -109,9 +110,18 @@
     }
     .video-card iframe {
       width: 100%;
+      min-height: 0;
       aspect-ratio: 16 / 9;
       border: 0;
       display: block;
+    }
+    .video-card video {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      display: block;
+      object-fit: contain;
+      background: #000;
     }
     .video-card .video-label {
       display: block;
@@ -139,7 +149,7 @@
           <a href="../project3.html">UX Ethnography</a>
           <a href="../project4.html">Horse Racing Data</a>
           <a href="../project5.html">HorrorScope</a>
-          <a href="../project7.html">IAT313 Project</a>
+          <a href="../project7.html">Graveyard Shift</a>
         </div>
       </div>
       <div class="nav-dropdown">
@@ -149,8 +159,13 @@
           <a href="../activities.html">Activities</a>
         </div>
       </div>
+      <div class="nav-dropdown header-contact">
+        <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+        <div class="nav-dropdown-menu">
+          <a href="../about.html#resume">Resume</a>
+        </div>
+      </div>
     </nav>
-    <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </header>
   <div class="cursor-glow" aria-hidden="true"></div>
@@ -190,12 +205,24 @@
     </div>
 
     <section class="project-section">
-      <h2>The skill test</h2>
+      <h2>The Skill Test</h2>
       <p>The assignment was to model and animate a red panda plush under 10k polygons, with one motion of our choosing, such as a tail swishing side to side, waving a paw, ear flick, etc. We were encouraged to “flex” if we had the time, and I was eager to show my skills so I went the extra mile and did a complete animation.</p>
     </section>
 
     <section class="project-section">
-      <h2>Final animation</h2>
+      <h2>In-Class Presentation</h2>
+      <p>This was the final version of the in-class presentation that I continued developing for the project.</p>
+      <div class="video-card">
+        <video controls preload="metadata">
+          <source src="../capputest-video.mp4" type="video/mp4" />
+          Your browser does not support the video element.
+        </video>
+        <span class="video-label">In-Class Presentation — Final Version</span>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Final Animation</h2>
       <p>I was inspired by the popular YouTube meme <a href="https://youtu.be/xa1Zn6XrDlM?si=WKllJTqWsz65FPNH" target="_blank" rel="noopener">“he walk” by Narpy</a> to create a parody of my own with the red panda (or “Cappu,” the school mascot) model.</p>
       <div class="video-card">
         <iframe src="https://www.youtube.com/embed/6vX-vsB5CcI" title="Red Panda Walk final animation" allowfullscreen></iframe>
@@ -204,7 +231,7 @@
     </section>
 
     <section class="project-section">
-      <h2>Modeling process</h2>
+      <h2>Modeling Process</h2>
       <p>Five hour progress video of the skill test.</p>
       <div class="video-card">
         <iframe src="https://www.youtube.com/embed/rn2j4a31YvY" title="Red Panda Walk five-hour Blender progress video" allowfullscreen></iframe>
@@ -213,7 +240,7 @@
     </section>
 
     <section class="project-section">
-      <h2>Editing the parody</h2>
+      <h2>Editing the Parody</h2>
       <p>To do this, I learned DaVinci Resolve. It was my first time using the software. There were quite a few hiccups, but I had done some testing right before I began editing the animation. I had learned how to use the Effects and Inspector tabs to accomplish everything I wanted, such as green screen removal, mirror, snipping, etc.</p>
       <div class="video-card">
         <iframe src="https://www.youtube.com/embed/j3uRFUnH77s" title="Red Panda Walk two-hour DaVinci Resolve editing process" allowfullscreen></iframe>
