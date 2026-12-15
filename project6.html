@@ -3,30 +3,316 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Senior Project in Creative Media for IAT443 by Anthony Yiu." />
-  <title>IAT443 Project — Anthony Yiu</title>
+  <meta name="description" content="Virtual Ambassadors, Real Students — an IAT344 project by Anthony Yiu." />
+  <title>Virtual Ambassadors, Real Students — Anthony Yiu</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="project-page.css" />
+  <style>
+    .project-documentary-hero {
+      min-height: 420px;
+      margin: 24px 0;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      background: #111;
+    }
+    .project-documentary-hero iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 420px;
+      display: block;
+      border: 0;
+    }
+    .project-documentary-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 420px;
+      background:
+        linear-gradient(rgba(23, 23, 23, 0.08), rgba(23, 23, 23, 0.42)),
+        url("https://i.ytimg.com/vi/vUPFJOVmcT0/hqdefault.jpg") center / cover no-repeat;
+    }
+    .project-documentary-link::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 72px;
+      height: 72px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--cream);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+    .project-documentary-link::after {
+      content: "▶";
+      position: absolute;
+      top: 50%;
+      left: calc(50% + 3px);
+      transform: translate(-50%, -50%);
+      color: var(--ink);
+      font-size: 28px;
+    }
+    .project-process-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 18px 0 28px;
+    }
+    .process-media {
+      display: block;
+      margin: 24px 0 8px;
+    }
+    .process-media img {
+      width: 100%;
+      max-height: 620px;
+      display: block;
+      object-fit: contain;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+    }
+    .process-media + .caption {
+      margin-bottom: 28px;
+    }
+    .process-video {
+      width: 100%;
+      max-height: 620px;
+      display: block;
+      margin: 18px 0 8px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #111;
+      object-fit: contain;
+    }
+    .process-subheading {
+      margin: 32px 0 8px;
+      font: 600 1.08rem/1.2 var(--display);
+      letter-spacing: -0.02em;
+    }
+    .project-info.project-info-documentary {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin: 32px 0 28px;
+      padding: 22px 0;
+    }
+    .project-info.project-info-documentary strong {
+      max-width: 260px;
+      line-height: 1.45;
+    }
+    .iteration-card {
+      min-height: 220px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background:
+        linear-gradient(135deg, rgba(216, 246, 92, 0.24), rgba(174, 189, 255, 0.3)),
+        #fff;
+      color: var(--muted);
+      text-align: center;
+      padding: 24px;
+    }
+    .iteration-card {
+      min-height: 220px;
+      align-content: center;
+    }
+    .iteration-card strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--ink);
+      font: 600 18px/1.2 var(--display);
+    }
+    .project-media-link {
+      display: inline-flex;
+      margin: 8px 0 16px;
+      color: var(--purple);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .context-list {
+      columns: 2;
+      column-gap: 28px;
+      margin: 8px 0 16px;
+    }
+    .context-list li {
+      break-inside: avoid;
+    }
+    .caption {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    @media (max-width: 760px) {
+      .project-process-grid {
+        grid-template-columns: 1fr;
+      }
+      .context-list {
+        columns: 1;
+      }
+      .project-info.project-info-documentary {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .project-documentary-hero iframe {
+        min-height: 260px;
+      }
+    }
+  </style>
 </head>
 <body>
+  <div class="scroll-progress"></div>
   <header class="site-header project-nav">
     <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a>
-    <nav class="desktop-nav" aria-label="Primary navigation"><a href="index.html#work">Works</a><a href="about.html">About</a><div class="nav-dropdown header-contact"><a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a><div class="nav-dropdown-menu"><a href="about.html#resume">Resume</a></div></div></nav>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-dropdown">
+        <a href="index.html#work">Works <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="project6.html">Virtual Ambassadors, Real Students</a>
+          <a href="project2.html">Soul Containment Protocol</a>
+          <a href="project3.html">UX Ethnography</a>
+          <a href="project4.html">Horse Racing Data</a>
+          <a href="project7.html">Graveyard Shift</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="about.html">About <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+        <div class="nav-dropdown-menu"><a href="about.html">About</a><a href="activities.html">Activities</a></div>
+      </div>
+      <div class="nav-dropdown header-contact">
+        <a class="header-cta" href="mailto:aky6@sfu.ca">Get in touch</a>
+        <div class="nav-dropdown-menu"><a href="about.html#resume">Resume</a></div>
+      </div>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </header>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
   <main class="project-main" id="top">
-    <p class="project-kicker">IAT443 / Senior Project in Creative Media · Fall 2026</p>
-    <h1 class="project-title">Senior<br /><em>Project</em></h1>
-    <p class="project-intro">A senior-level creative media investigation combining skills and knowledge developed across the concentration. The project will explore recombinant, computational, and compositional structures across image, sound, video, and/or motion capture to tackle a meaningful problem and tell a thoughtful story.</p>
-    <div class="project-info">
-      <div><span class="project-label">Course</span><strong>IAT443</strong></div>
-      <div><span class="project-label">Format</span><strong>Creative media</strong></div>
-      <div><span class="project-label">Focus</span><strong>Image · Sound · Video</strong></div>
-      <div><span class="project-label">Term</span><strong>Fall 2026</strong></div>
-    </div>
+    <p class="project-kicker">IAT344 / Moving Images</p>
+    <h1 class="project-title">Virtual Ambassadors,<br /><em>Real Students</em></h1>
+
     <section class="project-section">
-      <h2>Project Direction</h2>
-      <p>This project will involve designing, producing, and critically appraising a substantial creative work. It is intended to bring together production, composition, and critical reflection while preparing for creative practice in a rapidly evolving computer-mediated world.</p>
+      <h2>Overview</h2>
+      <p>A short documentary exploring the origins of the VTuber program started by Simon Fraser University's StudioSIAT. The film highlights the institutional, technical, and cultural hurdles of pioneering such a program.</p>
     </section>
+
+    <figure class="project-documentary-hero">
+      <a
+        class="project-documentary-link"
+        href="https://youtu.be/vUPFJOVmcT0"
+        target="_blank"
+        rel="noopener"
+        aria-label="Watch Virtual Ambassadors, Real Students on YouTube">
+      </a>
+    </figure>
+    <a class="project-media-link" href="https://youtu.be/vUPFJOVmcT0" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+
+    <div class="project-info project-info-documentary">
+      <div><span class="project-label">Course</span><strong>IAT344 - Moving Images</strong></div>
+      <div><span class="project-label">Format</span><strong>Short Documentary</strong></div>
+      <div><span class="project-label">Subject</span><strong>StudioSIAT's Virtual Ambassador Program - Cappuverse</strong></div>
+    </div>
+
+    <section class="project-section">
+      <h2>Context</h2>
+      <p>A collaborative short documentary produced in IAT344 to document the origins of StudioSIAT's Virtual Ambassador Program.</p>
+      <p><strong>Purpose:</strong> IAT344 Course Project in collaboration with StudioSIAT</p>
+      <p><strong>Skills:</strong></p>
+      <ul class="context-list">
+        <li>Lighting</li>
+        <li>Cinematography</li>
+        <li>Sound recording</li>
+        <li>3D Editing</li>
+        <li>Compositing</li>
+      </ul>
+      <p><strong>Tools:</strong></p>
+      <ul class="context-list">
+        <li>Amaran 60x small lighting kit</li>
+        <li>Canon T8i Camera</li>
+        <li>Rokinon 24mm T1.5 Zoom Lens</li>
+        <li>Glidecam</li>
+        <li>Camera Tripod</li>
+        <li>Rode VideoMic</li>
+        <li>Boom Kit</li>
+        <li>Zoom H5 Recorder</li>
+        <li>Camera Slider</li>
+      </ul>
+      <p><strong>Software:</strong></p>
+      <ul class="context-list">
+        <li>DaVinci Resolve</li>
+        <li>Microsoft Clipchamp</li>
+        <li>Adobe After Effects</li>
+        <li>Blender</li>
+        <li>Autodesk MotionBuilder</li>
+        <li>Discord</li>
+        <li>OBS</li>
+      </ul>
+      <p><strong>Teammates:</strong> Aviel W. and Wesley Z.</p>
+      <p><strong>Timeframe:</strong> October-December 2026</p>
+      <p><strong>Interviewees:</strong></p>
+      <ul>
+        <li>J Tseng, StudioSIAT Manager</li>
+        <li>Susan Clements-Vivian, Associate Director of SFU SIAT</li>
+        <li>Faye Ayato, Cappuverse Virtual Ambassador</li>
+      </ul>
+      <p><strong>My role:</strong> I was the co-director of the documentary and was responsible for on-set filming, lighting, and sound recording, as well as for post-production editing. Additionally, I was the sole client contact and performed 3D editing in Blender and MotionBuilder to produce virtual interview footage.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Objective</h2>
+      <p>The goal of this project was to spread awareness for our school's new virtual ambassador program, targeting current SFU students as well as prospective SIAT students. This is because, even after existing for almost two years, not everyone in the School of Interactive Arts and Technology, where StudioSIAT is based, is aware of the program's existence, let alone the rest of Simon Fraser University.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Description of Solution</h2>
+      <p>Our documentary introduces audiences to the program by showing the challenges the studio faced to get such a program off the ground. This helps solve a major hurdle faced by StudioSIAT: many students and faculty are unaware of VTubing, the medium that our virtual ambassadors use to represent the school.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Process</h2>
+      <p>There were several challenges and major revisions throughout the making of this project.</p>
+      <h3 class="process-subheading">Weeks 1–2</h3>
+      <p>Initially, during weeks one and two, our project concept was a mockumentary. The idea was to feature the Cappuverse program talents and highlight their personalities in a fun and engaging way while covering the StudioSIAT facilities.</p>
+      <figure class="process-media">
+        <img src="IAT344-virtual-ambassadors/week-2-logline.png" alt="Week 2 logline and PechaKucha treatment comparison" loading="lazy" />
+      </figure>
+      <p class="caption">Figure 1. Week 2 logline and treatment PechaKucha.</p>
+      <p>This proposal was rejected by StudioSIAT due to concern about the quality of work for such an ambitious idea. The main issue was that the idea required heavy amounts of editing to include the ambassadors' virtual avatars in the film. We were given skill tests to evaluate our compositing ability (Figure 2); however, we still reworked our idea.</p>
+      <video class="process-video" controls preload="metadata" aria-label="Compositing skill test">
+        <source src="IAT344-virtual-ambassadors/composition-skill-test.webm" type="video/webm" />
+        <source src="IAT344-virtual-ambassadors/composition-skill-test.mp4" type="video/mp4" />
+        <source src="IAT344-virtual-ambassadors/composition-skill-test.mov" type="video/quicktime" />
+        Your browser does not support this video format.
+      </video>
+      <p><a class="project-media-link" href="IAT344-virtual-ambassadors/composition-skill-test.mp4" target="_blank" rel="noopener">Open the compositing skill test ↗</a></p>
+      <p class="caption">Figure 2. Compositing test of animated characters with a green screen using DaVinci Resolve. October 2026.</p>
+      <h3 class="process-subheading">Weeks 3–4</h3>
+      <p>Starting in week three, our idea changed to a more standard documentary format featuring the Cappuverse Generation Two talents, Wren Akane and Apollo. This decision was influenced by the fact that these two were the first to respond. The Generation One talents, Mo and Faye Ayato, were also asked, but they had not responded. We had envisioned a documentary featuring all the talents, with a structure that introduced the program and interviewed both generations. However, with responses from only Wren and Apollo, we shifted the documentary's focus to the two of them entirely (Figure 3).</p>
+      <figure class="process-media">
+        <img src="IAT344-virtual-ambassadors/week-3-storyboard.png" alt="Storyboard featuring Wren Akane and Apollo" loading="lazy" />
+      </figure>
+      <p class="caption">Figure 3. Storyboard featuring Wren Akane and Apollo.</p>
+      <p>The tone remained somewhat humorous, but was dialed back from the earlier concept, retaining the idea of highlighting the talents' personalities through clips from their YouTube streams.</p>
+      <h3 class="process-subheading">Week 5</h3>
+      <p>Starting from week five, we saw the beginnings of the project's biggest issue: scheduling and availability. StudioSIAT is a production studio that works with several courses throughout SIAT, and as the term approached its end, the team became increasingly busy. On top of that, a Montreal trip involving all of StudioSIAT occurred between weeks five and six, further exacerbating contact challenges. We had to wait until late into week six for feedback on the draft and interview questions. Luckily, I had a class with the interviewees J and Susan, who suggested that we reevaluate the focus and story of the documentary and make the interview questions more specific.</p>
+      <p>This marked a major turning point in the project because the feedback made us reconsider the purpose of the project. Simply showcasing and interviewing Generation Two was not sufficient, as the number of people interested in that focus would be negligible. We had to consider who would watch the documentary and what kind of story we were telling.</p>
+      <p>This left us in a tough position, as we had two weeks to produce a rough cut of the documentary. Over the weekend, I held several meetings with my team to revise the draft. We overhauled the Generation Two concept and transformed it into a focus on the beginnings of the virtual ambassador program. The hook was how the program is the “world's first university VTuber program,” and we expanded from there. With the shift away from the talents and more toward the program itself, we narrowed the scope to a single ambassador interviewee to allocate more attention to the studio manager, J, and the SIAT associate director, Susan. We reworked the previous questions and had a draft ready by week seven for feedback.</p>
+      <h3 class="process-subheading">Week 7</h3>
+      <p>By week seven, we were scheduling interviews and booking the studio for filming B-roll footage while waiting for feedback on our new draft. We had previously asked the Generation Two talents to take part in our documentary; however, with our new focus, a Generation One talent would be more relevant, so we sent a request and soon received a response from Faye Ayato. Week seven was very frantic. Once we received feedback, we had to adjust our framing of the documentary to feel less combative toward SFU administration, as it was, previously, a major component of the challenges the studio faced before the program was approved.</p>
+      <p>We also had our first interview soon after, with SFU SIAT Associate Director Susan Clements-Vivian. The interview and preparations took a heavy mental and physical toll. This was also where our biggest mistake occurred: in the rush, we forgot to save the sound recording before returning the equipment to the library.</p>
+      <h3 class="process-subheading">Week 8</h3>
+      <p>While we still retained the camera audio, the location we chose to represent Susan's position, floor five overlooking the school, brought unbearable background noise from the mall below. We scheduled another interview with her, but due to insufficient interview footage, we had to request an extension for the rough cut submission. This was because our interviews with J and Faye were scheduled for the following day.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Takeaways</h2>
+      <p>Reflect on what was learned from researching and producing the documentary. Include the insights gained from the full process and the lessons that will inform future moving-image work.</p>
+    </section>
+
   </main>
   <div class="back-to-top-wrap"><div></div><a class="back-to-top" href="#top">↑ Back to top</a><div class="next-project"><a href="project7.html">Graveyard Shift →</a></div></div>
   <footer class="site-footer section-pad"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>Anthony Yiu</span></a><p>© 2026 Anthony Yiu. Interactive Arts &amp; Technology.</p></footer>

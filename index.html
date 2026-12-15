@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Anthony Yiu — Interactive Arts & Technology portfolio." />
+  <meta name="theme-color" content="#f2eee7" />
   <title>Anthony Yiu — Interactive Arts Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,8 +21,8 @@
       <div class="nav-dropdown">
         <a href="#work">Works <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
         <div class="nav-dropdown-menu">
-          <a href="project1.html">A Beautiful Machine</a>
           <a href="project2.html">Soul Containment Protocol</a>
+          <a href="project6.html">Virtual Ambassadors, Real Students</a>
           <a href="project3.html">UX Ethnography</a>
           <a href="project4.html">Horse Racing Data</a>
           <a href="project5.html">HorrorScope</a>
@@ -47,38 +48,58 @@
   <div class="cursor-glow" aria-hidden="true"></div>
 
   <main>
-    <section class="work section-pad" id="work">
-      <div class="section-heading reveal"><div><h2>Projects</h2></div></div>
+    <section class="work section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <div><h1 id="work-title">Projects</h1></div>
+      </div>
       <div class="project-grid">
-        <a class="project-card reveal" href="project1.html">
-          <span class="image-label">IAT106 / 01</span>
-          <div class="project-image image-arc"><img src="beautiful-machine-preview.png" alt="Preview of the completed beautiful machine model" /></div>
-          <div class="project-meta"><div><h3>A Beautiful Machine</h3><p>Physical model · Sep–Dec 2024</p></div><span class="arrow">&gt;</span></div>
+        <a class="project-card reveal" href="project6.html">
+          <span class="image-label">IAT344 / 06</span>
+          <div class="project-image image-common">
+            <div class="common-type">Virtual<br /><span>Students</span></div>
+          </div>
+          <span class="project-overlay">          <span class="overlay-kicker">IAT344 · Short Documentary</span><span class="overlay-summary">A short documentary exploring the origins of StudioSIAT's VTuber program and the institutional, technical, and cultural hurdles involved in pioneering it.</span><span class="overlay-link">Explore project</span></span>
+          <div class="project-meta"><div><h3>Virtual Ambassadors, Real Students</h3><p>IAT344 · Moving Images · SFU</p></div><span class="arrow">&gt;</span></div>
         </a>
         <a class="project-card reveal" href="project2.html">
           <span class="image-label">IAT343 / 02</span>
-          <div class="project-image image-mori"><img src="IAT343-soul-containment-porotcol/f0.avif" alt="3D short film still" /></div>
-          <div class="project-meta"><div><h3>Soul Containment Protocol</h3><p>3D short film · May–Aug 2025</p></div><span class="arrow">&gt;</span></div>
+          <div class="project-image image-mori">
+            <img src="IAT343-soul-containment-porotcol/f0.avif" alt="3D short film still" />
+          </div>
+          <span class="project-overlay"><span class="overlay-kicker">3D Animation · Collaboration</span><span class="overlay-summary">A stylized animated thriller about agents raiding a cultist hideout. I built environments, rigged characters, and helped bring the film together.</span><span class="overlay-link">Explore project</span></span>
+          <div class="project-meta"><div><h3>Soul Containment Protocol</h3><p>3D Short Film · May–Aug 2025</p></div><span class="arrow">&gt;</span></div>
         </a>
         <a class="project-card reveal" href="project3.html">
           <span class="image-label">UX / 03</span>
-          <div class="project-image image-pulse"><img src="https://framerusercontent.com/images/4eAmUKOrU4b9NrSsVXRGDdxcmiY.png?width=581&height=360" alt="UX research project" /></div>
-          <div class="project-meta"><div><h3>UX Ethnography — Vancouver Rabbit Rescue &amp; Advocacy</h3><p>User experience research · Fall 2025</p></div><span class="arrow">&gt;</span></div>
+          <div class="project-image image-pulse">
+            <img src="https://framerusercontent.com/images/4eAmUKOrU4b9NrSsVXRGDdxcmiY.png?width=581&height=360" alt="UX research project" />
+          </div>
+          <span class="project-overlay"><span class="overlay-kicker">UX Research · Interaction Design</span><span class="overlay-summary">Working with Vancouver Rabbit Rescue &amp; Advocacy, our team studied the adoption experience and identified opportunities to better support adopters and coordinators.</span><span class="overlay-link">Explore project</span></span>
+          <div class="project-meta"><div><h3>UX Ethnography — Vancouver Rabbit Rescue &amp; Advocacy</h3><p>User Experience Research · Fall 2025</p></div><span class="arrow">&gt;</span></div>
         </a>
         <a class="project-card reveal" href="project4.html">
           <span class="image-label">DATA / 04</span>
-          <div class="project-image image-common"><img src="horse-racing-preview.png" alt="Horse Racing Data visualization preview" /></div>
+          <div class="project-image image-common">
+            <img src="horse-racing-preview.png" alt="Horse Racing Data visualization preview" />
+          </div>
+          <span class="project-overlay"><span class="overlay-kicker">Data Visualization · Data Storytelling</span><span class="overlay-summary">An interactive exploration of horse racing records, turning dense statistics into approachable views for curious and casual fans.</span><span class="overlay-link">Explore project</span></span>
           <div class="project-meta"><div><h3>Horse Racing Data</h3><p>Data Visualization · Spring 2026</p></div><span class="arrow">&gt;</span></div>
         </a>
         <a class="project-card reveal" href="project5.html">
           <span class="image-label">IAT202 / 05</span>
-          <div class="project-image image-mori"><div class="common-type">horror<br /><span>scope</span></div></div>
-          <div class="project-meta"><div><h3>HorrorScope</h3><p>IAT202 short film · Fall 2024</p></div><span class="arrow">&gt;</span></div>
+          <div class="project-image image-mori">
+            <div class="common-type">Horror<br /><span>Scope</span></div>
+          </div>
+          <span class="project-overlay"><span class="overlay-kicker">Short Film · Horror</span><span class="overlay-summary">A student ignores a horoscope warning them to stay awake. This collaborative short explores suspense through sequencing, sound, and visual effects.</span><span class="overlay-link">Explore project</span></span>
+          <div class="project-meta"><div><h3>HorrorScope</h3><p>IAT202 Short Film · Fall 2024</p></div><span class="arrow">&gt;</span></div>
         </a>
         <a class="project-card reveal" href="project7.html">
           <span class="image-label">IAT313 / 07</span>
-          <div class="project-image image-graveyard"><img src="IAT313-graveyard-shift/graveyard-shift-logo.png" alt="Graveyard Shift logo" /></div>
-          <div class="project-meta"><div><h3>Graveyard Shift</h3><p>Visual novel · May–Aug 2025</p></div><span class="arrow">&gt;</span></div>
+          <div class="project-image image-graveyard">
+            <img src="IAT313-graveyard-shift/graveyard-shift-logo.png" alt="Graveyard Shift logo" />
+          </div>
+          <span class="project-overlay"><span class="overlay-kicker">Visual Novel · Game Art</span><span class="overlay-summary">A haunted office traps a janitor and his coworkers. I created backgrounds, sprites, and animations for this branching story-driven game.</span><span class="overlay-link">Explore project</span></span>
+          <div class="project-meta"><div><h3>Graveyard Shift</h3><p>Visual Novel · May–Aug 2025</p></div><span class="arrow">&gt;</span></div>
         </a>
       </div>
       
