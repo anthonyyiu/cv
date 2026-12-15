@@ -51,20 +51,30 @@ document.addEventListener('click', (event) => {
   }
 });
 
-// Reveal animation
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
+// Reveal page sections as they enter the viewport.
+const revealElements = document.querySelectorAll(
+  '.reveal, .project-main > *, .about-page > *, .activities-page > h1, .activities-page > h2, .activities-page > p, .projects-list > *'
+);
 
-document.querySelectorAll('.reveal').forEach((element, index) => {
-  element.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
-  observer.observe(element);
-});
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        entry.target.classList.remove('reveal-pending');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealElements.forEach((element, index) => {
+    element.classList.add('reveal', 'reveal-pending');
+    element.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 55}ms`);
+    observer.observe(element);
+  });
+} else {
+  revealElements.forEach((element) => element.classList.add('visible'));
+}
 
 // Scroll progress
 const progressBar = document.querySelector('.scroll-progress');
