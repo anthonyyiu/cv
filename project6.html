@@ -153,6 +153,18 @@
     .context-list li {
       break-inside: avoid;
     }
+    .software-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin: 8px 0 20px;
+    }
+    .software-category > p {
+      margin-bottom: 4px;
+    }
+    .software-category .context-list {
+      columns: 1;
+    }
     .caption {
       max-width: 760px;
       color: var(--muted);
@@ -165,6 +177,9 @@
       }
       .context-list {
         columns: 1;
+      }
+      .software-grid {
+        grid-template-columns: 1fr;
       }
       .project-info.project-info-documentary {
         grid-template-columns: 1fr;
@@ -256,22 +271,30 @@
         <li>Camera Slider</li>
       </ul>
       <p><strong>Software:</strong></p>
-      <p><strong>Film Editing:</strong></p>
-      <ul class="context-list">
-        <li>DaVinci Resolve</li>
-        <li>Microsoft Clipchamp</li>
-        <li>Adobe After Effects</li>
-      </ul>
-      <p><strong>3D Editing:</strong></p>
-      <ul class="context-list">
-        <li>Blender</li>
-        <li>Autodesk MotionBuilder</li>
-      </ul>
-      <p><strong>Virtual Interviews:</strong></p>
-      <ul class="context-list">
-        <li>Discord</li>
-        <li>OBS</li>
-      </ul>
+      <div class="software-grid">
+        <div class="software-category">
+          <p><strong>Film Editing</strong></p>
+          <ul class="context-list">
+            <li>DaVinci Resolve</li>
+            <li>Microsoft Clipchamp</li>
+            <li>Adobe After Effects</li>
+          </ul>
+        </div>
+        <div class="software-category">
+          <p><strong>3D Editing</strong></p>
+          <ul class="context-list">
+            <li>Blender</li>
+            <li>Autodesk MotionBuilder</li>
+          </ul>
+        </div>
+        <div class="software-category">
+          <p><strong>Virtual Interviews</strong></p>
+          <ul class="context-list">
+            <li>Discord</li>
+            <li>OBS</li>
+          </ul>
+        </div>
+      </div>
       <p><strong>Teammates:</strong> Aviel W. and Wesley Z.</p>
       <p><strong>Timeframe:</strong> October-December 2026</p>
       <p><strong>Interviewees:</strong></p>
